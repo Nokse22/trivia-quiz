@@ -73,61 +73,17 @@
                             <property name="vexpand">True</property>
                             <child>
                               <object class="AdwComboRow" id="difficulty_row">
-                                <property name="model">
-                                  <object class="GtkStringList">
-                                    <property name="strings">Any Difficulty
-Easy
-Medium
-Hard</property>
-                                  </object>
-                                </property>
-                                <property name="title">Difficulty</property>
+                                <property name="title" translatable="yes">Difficulty</property>
                               </object>
                             </child>
                             <child>
                               <object class="AdwComboRow" id="category_row">
-                                <property name="model">
-                                  <object class="GtkStringList" id="categories_string_list">
-                                    <property name="strings">Any Category
-General Knowledge
-Entertainment: Books
-Entertainment: Film
-Entertainment: Music
-Entertainment: Musicals &amp; Theatres
-Entertainment: Television
-Entertainment: Video Games
-Entertainment: Board Games
-Science &amp; Nature
-Science: Computers
-Science: Mathematics
-Mythology
-Sports
-Geography
-History
-Politics
-Art
-Celebrities
-Animals
-Vehicles
-Entertainment: Comics
-Science: Gadgets
-Entertainment: Japanese Anime &amp; Manga
-Entertainment: Cartoon &amp; Animations</property>
-                                  </object>
-                                </property>
-                                <property name="title">Category</property>
+                                <property name="title" translatable="yes">Category</property>
                               </object>
                             </child>
                             <child>
                               <object class="AdwComboRow" id="type_row">
-                                <property name="model">
-                                  <object class="GtkStringList">
-                                    <property name="strings">Any Type
-Multiple Choice
-True or False</property>
-                                  </object>
-                                </property>
-                                <property name="title">Type</property>
+                                <property name="title" translatable="yes">Type</property>
                               </object>
                             </child>
                           </object>
@@ -485,15 +441,15 @@ suggested-action</property>
     <section>
       <item>
         <attribute name="action">app.contribute-to-otdb</attribute>
-        <attribute name="label">Contribute to Open Trivia DB</attribute>
+        <attribute name="label" translatable="yes">Contribute to Open Trivia DB</attribute>
       </item>
       <item>
         <attribute name="action">win.show-help-overlay</attribute>
-        <attribute name="label">Keyboard Shortcuts</attribute>
+        <attribute name="label" translatable="yes">Keyboard Shortcuts</attribute>
       </item>
       <item>
         <attribute name="action">app.about</attribute>
-        <attribute name="label">About Trivia Quiz</attribute>
+        <attribute name="label" translatable="yes">About Trivia Quiz</attribute>
       </item>
     </section>
   </menu>

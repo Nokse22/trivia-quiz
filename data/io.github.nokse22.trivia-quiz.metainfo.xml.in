@@ -18,7 +18,7 @@ Questions are only available in English.</p>
   <launchable type="desktop-id">io.github.nokse22.trivia-quiz.desktop</launchable>
 
   <developer id="io.github.nokse22">
-    <name translatable="no">Nokse</name>
+    <name translate="no">Nokse</name>
   </developer>
 
   <url type="homepage">https://github.com/Nokse22/trivia-quiz</url>
@@ -43,29 +43,29 @@ Questions are only available in English.</p>
 
   <releases>
     <release version="1.1.0" date="2025-05-04">
-		  <description  translatable="no">
+		  <description  translate="no">
 			  <p>Updated GNOME runtime</p>
 		    <p>Added Arabic translation (x9a)</p>
 		  </description>
 	  </release>
     <release version="1.0.1" date="2024-09-18">
-		  <description  translatable="no">
+		  <description  translate="no">
 			  <p>Updated Spinners to new Libadwaita ones</p>
 		  </description>
 	  </release>
     <release version="1.0.0" date="2024-09-18">
-		  <description  translatable="no">
+		  <description  translate="no">
 			  <p>Updated to GNOME 47!</p>
 		  </description>
 	  </release>
     <release version="0.2.2" date="2024-05-25">
-		  <description  translatable="no">
+		  <description  translate="no">
 			  <p>Updated screenshots</p>
 		    <p>Improved icon</p>
 		  </description>
 	  </release>
     <release version="0.2.1" date="2024-05-22">
-		  <description  translatable="no">
+		  <description  translate="no">
 			  <p>Minor design improvements</p>
 		    <p>Now it won't ask the same question twice anymore</p>
 		    <p>Better screenshots</p>
@@ -78,27 +78,27 @@ Questions are only available in English.</p>
 		  </description>
 	  </release>
     <release version="0.1.4" date="2023-09-04">
-		  <description  translatable="no">
+		  <description  translate="no">
 			  <p>Fixed bug</p>
 		  </description>
 	  </release>
     <release version="0.1.3" date="2023-08-22">
-		  <description  translatable="no">
+		  <description  translate="no">
 			  <p>changed app id</p>
 		  </description>
 	  </release>
     <release version="0.1.2" date="2023-08-22">
-		  <description  translatable="no">
+		  <description  translate="no">
 			  <p>Fixed bugs</p>
 		  </description>
 	  </release>
     <release version="0.1.1" date="2023-08-22">
-		  <description  translatable="no">
+		  <description  translate="no">
 			  <p>Rename the app to trivia quiz</p>
 		  </description>
 	  </release>
     <release version="0.1.0" date="2023-08-22">
-		  <description  translatable="no">
+		  <description  translate="no">
 			  <p>First release!</p>
 		  </description>
 	  </release>

@@ -28,9 +28,18 @@ import json
 import html
 import random
 import threading
+from locale import gettext as _
 
 from .question import Question
 from .backend import OpenTriviaDB
+
+
+def _set_choices(row, choices):
+    """Keep API values separate from the translated labels in a combo row."""
+    values, labels = zip(*choices)
+    row.set_model(Gtk.StringList.new(labels))
+    return values
+
 
 @Gtk.Template(resource_path='/io/github/nokse22/trivia-quiz/window.ui')
 class TriviaWindow(Adw.ApplicationWindow):
@@ -41,7 +50,6 @@ class TriviaWindow(Adw.ApplicationWindow):
     type_row = Gtk.Template.Child()
     home_button = Gtk.Template.Child()
 
-    categories_string_list = Gtk.Template.Child()
     stack = Gtk.Template.Child()
 
     # start_button = Gtk.Template.Child()
@@ -66,37 +74,44 @@ class TriviaWindow(Adw.ApplicationWindow):
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
 
-        self.difficulties = {"Any Difficulty": None, "Easy": "easy", "Medium": "medium", "Hard": "hard"}
-
-        self.types = {"Any Type": None, "Multiple Choice": "multiple", "True or False": "boolean"}
-
-        self.categories = {
-            'Any Category': None,
-            'General Knowledge': 9,
-            'Entertainment: Books': 10,
-            'Entertainment: Film': 11,
-            'Entertainment: Music': 12,
-            'Entertainment: Musicals & Theatres': 13,
-            'Entertainment: Television': 14,
-            'Entertainment: Video Games': 15,
-            'Entertainment: Board Games': 16,
-            'Science & Nature': 17,
-            'Science: Computers': 18,
-            'Science: Mathematics': 19,
-            'Mythology': 20,
-            'Sports': 21,
-            'Geography': 22,
-            'History': 23,
-            'Politics': 24,
-            'Art': 25,
-            'Celebrities': 26,
-            'Animals': 27,
-            'Vehicles': 28,
-            'Entertainment: Comics': 29,
-            'Science: Gadgets': 30,
-            'Entertainment: Japanese Anime & Manga': 31,
-            'Entertainment: Cartoon & Animations': 32
-        }
+        self.difficulties = _set_choices(self.difficulty_row, [
+            (None, _('Any Difficulty')),
+            ('easy', _('Easy')),
+            ('medium', _('Medium')),
+            ('hard', _('Hard')),
+        ])
+        self.types = _set_choices(self.type_row, [
+            (None, _('Any Type')),
+            ('multiple', _('Multiple Choice')),
+            ('boolean', _('True or False')),
+        ])
+        self.categories = _set_choices(self.category_row, [
+            (None, _('Any Category')),
+            (9, _('General Knowledge')),
+            (10, _('Entertainment: Books')),
+            (11, _('Entertainment: Film')),
+            (12, _('Entertainment: Music')),
+            (13, _('Entertainment: Musicals & Theatres')),
+            (14, _('Entertainment: Television')),
+            (15, _('Entertainment: Video Games')),
+            (16, _('Entertainment: Board Games')),
+            (17, _('Science & Nature')),
+            (18, _('Science: Computers')),
+            (19, _('Science: Mathematics')),
+            (20, _('Mythology')),
+            (21, _('Sports')),
+            (22, _('Geography')),
+            (23, _('History')),
+            (24, _('Politics')),
+            (25, _('Art')),
+            (26, _('Celebrities')),
+            (27, _('Animals')),
+            (28, _('Vehicles')),
+            (29, _('Entertainment: Comics')),
+            (30, _('Science: Gadgets')),
+            (31, _('Entertainment: Japanese Anime & Manga')),
+            (32, _('Entertainment: Cartoon & Animations')),
+        ])
 
         self.multiple_buttons = [
             self.answer_1, self.answer_2, self.answer_3, self.answer_4]
@@ -178,8 +193,8 @@ class TriviaWindow(Adw.ApplicationWindow):
         except Exception:
             return
 
-        self.category_label.set_label(question.category.capitalize())
-        self.difficulty_label.set_label(question.difficulty.capitalize())
+        self.category_label.set_label(_(question.category))
+        self.difficulty_label.set_label(_(question.difficulty.capitalize()))
 
         self.question_label.set_label(question.question_text)
 
@@ -198,7 +213,7 @@ class TriviaWindow(Adw.ApplicationWindow):
             self.answers_stack.set_visible_child_name("true_false_answers")
 
             for index, answer in enumerate(possible_answers):
-                self.true_false_buttons[index].set_label(answer)
+                self.true_false_buttons[index].set_label(_(answer))
                 if answer == question.correct_answer:
                     self.correct_button = self.true_false_buttons[index]
 
@@ -243,12 +258,9 @@ class TriviaWindow(Adw.ApplicationWindow):
 
     @Gtk.Template.Callback("on_start_button_clicked")
     def on_start_button_clicked(self, btn):
-        self.selected_difficulty = self.difficulties[
-            self.difficulty_row.get_selected_item().get_string()]
-        self.selected_category = self.categories[
-            self.category_row.get_selected_item().get_string()]
-        self.selected_type = self.types[
-            self.type_row.get_selected_item().get_string()]
+        self.selected_difficulty = self.difficulties[self.difficulty_row.get_selected()]
+        self.selected_category = self.categories[self.category_row.get_selected()]
+        self.selected_type = self.types[self.type_row.get_selected()]
 
         self.start_button_stack.set_visible_child_name("spinner")
 

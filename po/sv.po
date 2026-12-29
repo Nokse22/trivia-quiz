@@ -5,8 +5,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: trivia-quiz\n"
 "Report-Msgid-Bugs-To: https://github.com/Nokse22/trivia-quiz/issues\n"
-"POT-Creation-Date: 2024-03-11 19:58+0100\n"
-"PO-Revision-Date: 2026-12-29 17:50+0200\n"
+"POT-Creation-Date: 2026-12-29 15:51+0000\n"
+"PO-Revision-Date: 2026-12-29 17:52+0200\n"
 "Last-Translator: Anonymous\n"
 "Language-Team: Swedish\n"
 "Language: sv\n"
@@ -15,39 +15,205 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: data/io.github.nokse22.trivia-quiz.desktop.in:3 src/window.ui:63
+#: data/io.github.nokse22.trivia-quiz.desktop.in:2
+#: data/io.github.nokse22.trivia-quiz.metainfo.xml.in:3 src/window.ui:63
 msgid "Trivia Quiz"
 msgstr "Trivia Quiz"
 
-#: data/io.github.nokse22.trivia-quiz.desktop.in:9
+#: data/io.github.nokse22.trivia-quiz.desktop.in:8
 msgid "GNOME;GTK;ArcadeGame;Game;"
 msgstr "GNOME;GTK;arkadspel;spel;frågesport;quiz;allmänbildning;"
 
-#: src/window.ui:149
+#: data/io.github.nokse22.trivia-quiz.metainfo.xml.in:10
+msgid "Respond to endless questions"
+msgstr "Svara på hur många frågor du vill"
+
+#: data/io.github.nokse22.trivia-quiz.metainfo.xml.in:12
+msgid ""
+"This app let's you respond to an endless stream of questions. It uses Open "
+"Trivia database. Questions are only available in English."
+msgstr ""
+"Testa dina kunskaper med frågor från Open Trivia DB. Du kan svara på hur "
+"många frågor du vill. Frågorna finns bara på engelska."
+
+#: data/io.github.nokse22.trivia-quiz.metainfo.xml.in:110
+msgid "The home page of the app with the questions parameters"
+msgstr "Startsidan med inställningar för frågorna"
+
+#: data/io.github.nokse22.trivia-quiz.metainfo.xml.in:115
+#: data/io.github.nokse22.trivia-quiz.metainfo.xml.in:125
+msgid "A multiple answers question"
+msgstr "En flervalsfråga"
+
+#: data/io.github.nokse22.trivia-quiz.metainfo.xml.in:120
+msgid "A true or false question"
+msgstr "En fråga med svarsalternativen sant och falskt"
+
+#: src/window.py:78
+msgid "Any Difficulty"
+msgstr "Alla svårighetsgrader"
+
+#: src/window.py:79
+msgid "Easy"
+msgstr "Lätt"
+
+#: src/window.py:80
+msgid "Medium"
+msgstr "Medel"
+
+#: src/window.py:81
+msgid "Hard"
+msgstr "Svår"
+
+#: src/window.py:84
+msgid "Any Type"
+msgstr "Alla frågetyper"
+
+#: src/window.py:85
+msgid "Multiple Choice"
+msgstr "Flervalsfrågor"
+
+#: src/window.py:86
+msgid "True or False"
+msgstr "Sant eller falskt"
+
+#: src/window.py:89
+msgid "Any Category"
+msgstr "Alla kategorier"
+
+#: src/window.py:90
+msgid "General Knowledge"
+msgstr "Allmänbildning"
+
+#: src/window.py:91
+msgid "Entertainment: Books"
+msgstr "Böcker"
+
+#: src/window.py:92
+msgid "Entertainment: Film"
+msgstr "Film"
+
+#: src/window.py:93
+msgid "Entertainment: Music"
+msgstr "Musik"
+
+#: src/window.py:94
+msgid "Entertainment: Musicals & Theatres"
+msgstr "Musikaler och teater"
+
+#: src/window.py:95
+msgid "Entertainment: Television"
+msgstr "Tv"
+
+#: src/window.py:96
+msgid "Entertainment: Video Games"
+msgstr "Dator- och tv-spel"
+
+#: src/window.py:97
+msgid "Entertainment: Board Games"
+msgstr "Brädspel"
+
+#: src/window.py:98
+msgid "Science & Nature"
+msgstr "Vetenskap och natur"
+
+#: src/window.py:99
+msgid "Science: Computers"
+msgstr "Datorer"
+
+#: src/window.py:100
+msgid "Science: Mathematics"
+msgstr "Matematik"
+
+#: src/window.py:101
+msgid "Mythology"
+msgstr "Mytologi"
+
+#: src/window.py:102
+msgid "Sports"
+msgstr "Sport"
+
+#: src/window.py:103
+msgid "Geography"
+msgstr "Geografi"
+
+#: src/window.py:104
+msgid "History"
+msgstr "Historia"
+
+#: src/window.py:105
+msgid "Politics"
+msgstr "Politik"
+
+#: src/window.py:106
+msgid "Art"
+msgstr "Konst"
+
+#: src/window.py:107
+msgid "Celebrities"
+msgstr "Kändisar"
+
+#: src/window.py:108
+msgid "Animals"
+msgstr "Djur"
+
+#: src/window.py:109
+msgid "Vehicles"
+msgstr "Fordon"
+
+#: src/window.py:110
+msgid "Entertainment: Comics"
+msgstr "Tecknade serier"
+
+#: src/window.py:111
+msgid "Science: Gadgets"
+msgstr "Teknikprylar"
+
+#: src/window.py:112
+msgid "Entertainment: Japanese Anime & Manga"
+msgstr "Japansk anime och manga"
+
+#: src/window.py:113
+msgid "Entertainment: Cartoon & Animations"
+msgstr "Tecknat och animerat"
+
+#: src/window.ui:76
+msgid "Difficulty"
+msgstr "Svårighetsgrad"
+
+#: src/window.ui:81
+msgid "Category"
+msgstr "Kategori"
+
+#: src/window.ui:86
+msgid "Type"
+msgstr "Frågetyp"
+
+#: src/window.ui:105
 msgid "Start"
 msgstr "Starta"
 
-#: src/window.ui:239
+#: src/window.ui:194
 msgid "True"
 msgstr "Sant"
 
-#: src/window.ui:246
+#: src/window.ui:201
 msgid "False"
 msgstr "Falskt"
 
-#: src/window.ui:340
+#: src/window.ui:295
 msgid "There was an error connecting to the server."
 msgstr "Det gick inte att ansluta till servern."
 
-#: src/window.ui:343
+#: src/window.ui:298
 msgid "No Connection"
 msgstr "Ingen anslutning"
 
-#: src/window.ui:362
+#: src/window.ui:317
 msgid "Retry"
 msgstr "Försök igen"
 
-#: src/window.ui:403
+#: src/window.ui:357
 msgid ""
 "There are no more questions for this set of parameters. Reset your token or "
 "change parameters."
@@ -55,17 +221,29 @@ msgstr ""
 "Inga fler frågor matchar dina val. Återställ frågehistoriken eller ändra "
 "inställningarna."
 
-#: src/window.ui:406 src/window.ui:470
+#: src/window.ui:360 src/window.ui:423
 msgid "No More Questions"
 msgstr "Inga fler frågor"
 
-#: src/window.ui:425
+#: src/window.ui:379
 msgid "Reset"
 msgstr "Återställ"
 
-#: src/window.ui:467
+#: src/window.ui:420
 msgid "There are no questions for this set of parameters."
 msgstr "Inga frågor matchar dina val."
+
+#: src/window.ui:444
+msgid "Contribute to Open Trivia DB"
+msgstr "Bidra till Open Trivia DB"
+
+#: src/window.ui:448
+msgid "Keyboard Shortcuts"
+msgstr "Kortkommandon"
+
+#: src/window.ui:452
+msgid "About Trivia Quiz"
+msgstr "Om Trivia Quiz"
 
 #: src/gtk/help-overlay.ui:11
 msgctxt "shortcut window"
