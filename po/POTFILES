@@ -1,4 +1,6 @@
 data/io.github.nokse22.trivia-quiz.desktop.in
 data/io.github.nokse22.trivia-quiz.gschema.xml
+data/io.github.nokse22.trivia-quiz.metainfo.xml.in
+src/window.py
 src/window.ui
 src/gtk/help-overlay.ui

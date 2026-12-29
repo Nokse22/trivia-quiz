@@ -31,7 +31,7 @@ localedir = '@localedir@'
 
 sys.path.insert(1, pkgdatadir)
 signal.signal(signal.SIGINT, signal.SIG_DFL)
-locale.bindtextdomain('trivia', localedir)
+locale.bindtextdomain('trivia-quiz', localedir)
 locale.textdomain('trivia-quiz')
 gettext.install('trivia-quiz', localedir)
 
