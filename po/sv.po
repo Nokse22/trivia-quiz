@@ -1,0 +1,83 @@
+# Swedish translation for Trivia Quiz.
+# This file is distributed under the same license as the trivia-quiz package.
+# SPDX-License-Identifier: GPL-3.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: trivia-quiz\n"
+"Report-Msgid-Bugs-To: https://github.com/Nokse22/trivia-quiz/issues\n"
+"POT-Creation-Date: 2024-03-11 19:58+0100\n"
+"PO-Revision-Date: 2026-12-29 17:50+0200\n"
+"Last-Translator: Anonymous\n"
+"Language-Team: Swedish\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/io.github.nokse22.trivia-quiz.desktop.in:3 src/window.ui:63
+msgid "Trivia Quiz"
+msgstr "Trivia Quiz"
+
+#: data/io.github.nokse22.trivia-quiz.desktop.in:9
+msgid "GNOME;GTK;ArcadeGame;Game;"
+msgstr "GNOME;GTK;arkadspel;spel;frågesport;quiz;allmänbildning;"
+
+#: src/window.ui:149
+msgid "Start"
+msgstr "Starta"
+
+#: src/window.ui:239
+msgid "True"
+msgstr "Sant"
+
+#: src/window.ui:246
+msgid "False"
+msgstr "Falskt"
+
+#: src/window.ui:340
+msgid "There was an error connecting to the server."
+msgstr "Det gick inte att ansluta till servern."
+
+#: src/window.ui:343
+msgid "No Connection"
+msgstr "Ingen anslutning"
+
+#: src/window.ui:362
+msgid "Retry"
+msgstr "Försök igen"
+
+#: src/window.ui:403
+msgid ""
+"There are no more questions for this set of parameters. Reset your token or "
+"change parameters."
+msgstr ""
+"Inga fler frågor matchar dina val. Återställ frågehistoriken eller ändra "
+"inställningarna."
+
+#: src/window.ui:406 src/window.ui:470
+msgid "No More Questions"
+msgstr "Inga fler frågor"
+
+#: src/window.ui:425
+msgid "Reset"
+msgstr "Återställ"
+
+#: src/window.ui:467
+msgid "There are no questions for this set of parameters."
+msgstr "Inga frågor matchar dina val."
+
+#: src/gtk/help-overlay.ui:11
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Allmänt"
+
+#: src/gtk/help-overlay.ui:14
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Visa kortkommandon"
+
+#: src/gtk/help-overlay.ui:20
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Avsluta"
